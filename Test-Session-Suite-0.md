@@ -1,4 +1,4 @@
-**Product Name:** Shark Bowl.  
+**Product Name:** Shark Bowl 
   
 **Team Members:** Taryn Delhotal, Viet Phan, Taylor Spooner, Alex Warlen  
 ### Setup Information
