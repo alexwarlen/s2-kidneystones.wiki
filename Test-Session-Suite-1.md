@@ -27,7 +27,7 @@
 3. A webpage should display a graph titled "Correlation between High Job Satisfaction and Low Job Stress."  
 4. Hover over the right bottom-most point (Goldman Sachs) to reveal a tooltip. Please verify that the graph and tooltip look like the image below: 
 	
-![](https://cloud.githubusercontent.com/assets/7633119/6407168/dc1e10de-bdef-11e4-8ec1-4398c91200c3.png)
+![](https://cloud.githubusercontent.com/assets/8601155/6407241/06d9f792-bdf1-11e4-9b6b-8fde6384741b.png)
 
 **Postcondition:** The browser displays a graph with a title, as well as labeled axis. The page also displays a legend on the right side of the graph, showing the industry that the company is most directly correlated with. A tooltip should appear after hovering over a data point; this tooltip presents information about the company provided by the graph with additional Median Salary data.
 
