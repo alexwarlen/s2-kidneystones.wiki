@@ -22,9 +22,9 @@
 **Precondition:**  The computer is turned on and has an active connection to a network. The Google Chrome Browser is installed on the computer. 
 
 **Steps:**  
-1. Open a Google Chrome Browser.
-2. Drag the index.html file to your Google Chrome Web Browser to open the file.
-3. A web page should display a graph titled "Correlation between High Job Satisfaction and Low Job Stress."
+1. Open a Google Chrome Browser. 
+2. Drag the index.html file to your Google Chrome Web Browser to open the file. 
+3. A web page should display a graph titled "Correlation between High Job Satisfaction and Low Job Stress." 
 4. The user should see two drop down boxes above the graph, one for the x-axis and one for the y-axis. Changing the options in the dropdown box should change the graph. To test that this works properly, please change the dropdown box labeled x-axis to “High Job Meaning” and the y-axis to “High Job Satisfaction.” 
 	
 ![](https://cloud.githubusercontent.com/assets/8601155/6407241/06d9f792-bdf1-11e4-9b6b-8fde6384741b.png)
