@@ -27,9 +27,8 @@
 3. A web page should display a graph titled "Correlation between High Job Satisfaction and Low Job Stress."   
 4. The user should see two drop down boxes above the graph, one for the x-axis and one for the y-axis. Changing the options in the dropdown box should change the graph. To test that this works properly, please change the dropdown box labeled x-axis to “High Job Meaning” and the y-axis to “High Job Satisfaction.” 
 	
-![](https://cloud.githubusercontent.com/assets/8601155/6407241/06d9f792-bdf1-11e4-9b6b-8fde6384741b.png)
+![](https://cloud.githubusercontent.com/assets/6799758/6807513/20e43f4c-d20c-11e4-959c-51257797cdd8.png)
 
 **Postcondition:** The browser displays a graph with a new title, as well as updated labeled axis. The page also displays a legend on the right side of the graph, showing the industry that the company is most directly correlated with. 
 
 ---
-
