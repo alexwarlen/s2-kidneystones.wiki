@@ -5,9 +5,9 @@
 1. Turn on computer and open up Google Chrome Web Browser.   
 2. Navigate to https://github.com/alexwarlen/s2-kidneystones.  
 3. Click on “Download Zip” on lower right hand section of page to receive a copy of our program.    
-4. Unzip the file into your location of choice with your favorite unzipping program, we recommend 7-Zip. 
-5. Open up the folder called SharkBowl.
-6. Inside the SharkBowl directory, you will notice a couple of files, one of which is named index.html.  
+4. Unzip the file into your location of choice with your favorite unzipping program, we recommend 7-Zip.    
+5. Open up the folder called SharkBowl.    
+6. Inside the SharkBowl directory, you will notice a couple of files, one of which is named index.html.     
 
 ### Tests
 
