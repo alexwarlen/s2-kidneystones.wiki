@@ -26,7 +26,7 @@
 3. A web page should display a graph titled "Percentage of Low Job Stress vs. Percentage of High Job Satisfaction"   
 4. The user should see three drop down boxes above the graph, one for the x-axis, one for the y-axis, and one for the bubble data. Clicking the "Submit" button should change the graph. To test that this works properly, please change the dropdown box labeled x-axis to “Job Meaning," the y-axis to “Stress," and the bubble size to "Median Pay." 
 	
-![](https://cloud.githubusercontent.com/assets/6799758/6807513/20e43f4c-d20c-11e4-959c-51257797cdd8.png)
+![](https://cloud.githubusercontent.com/assets/7633119/6890340/d38f105e-d65d-11e4-9744-d3721377c587.png)
 
 **Postcondition:** The browser displays a graph with a new title, as well as updated labeled axes. The page also displays a legend on the right side of the graph.
 
