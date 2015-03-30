@@ -29,6 +29,6 @@
 	
 ![](https://cloud.githubusercontent.com/assets/6799758/6807513/20e43f4c-d20c-11e4-959c-51257797cdd8.png)
 
-**Postcondition:** The browser displays a graph with a new title, as well as updated labeled axis. The page also displays a legend on the right side of the graph, showing the industry that the company is most directly correlated with. 
+**Postcondition:** The browser displays a graph with a new title, as well as updated labeled axes. The page also displays a legend on the right side of the graph, showing the industry that the company is most directly correlated with. 
 
 ---
