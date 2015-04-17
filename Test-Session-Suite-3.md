@@ -32,9 +32,8 @@
 **Postcondition:** The browser displays an interactive graph with a legend on the right side. The code is clean and is organized into multiple files.
 
 
-
-
-
+---
+  
 **Test Case Number:** S-3-01  
 
 **Author:** Alex Warlen  
